@@ -1,0 +1,5 @@
+coin_id,symbol,name,price_usd,last_updated
+btc,BTC,Bitcoin,30000,2025-12-24T00:00:00Z
+eth,ETH,Ethereum,2000,2025-12-24T00:00:00Z
+ltc,LTC,Litecoin,100,2025-12-24T00:00:00Z
+

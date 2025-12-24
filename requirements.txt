@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+httpx
+sqlalchemy[asyncio]
+psycopg2-binary
+pydantic
+alembic
+pytest
+pytest-cov
+pytest-mock
+prometheus-client
+ruff
+black
+fuzzywuzzy[speedup]
